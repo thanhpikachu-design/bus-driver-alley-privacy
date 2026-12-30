@@ -1,0 +1,19 @@
+{
+  "name": "Bus Driver Alley: Tight Turns",
+  "short_name": "Bus Driver Alley",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#2b1a10",
+  "theme_color": "#2b1a10",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icon_180.png", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+    {"src": "icon_180.png", "sizes": "180x180", "type": "image/png", "purpose": "maskable"},
+    {"src": "icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
